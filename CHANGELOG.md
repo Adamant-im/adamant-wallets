@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - Added optional `minVersion` to the OpenAPI `Service` schema
 - Added IP fallback `167.86.99.198` for the `dschubba.adm.im` node
 - Added IP fallback `159.69.31.136` for the `bid.adamant.im` node
+- Added IP fallback `46.4.37.157` for the `lake.adamant.im` node
 
 ### Changed
 
@@ -20,10 +21,14 @@ All notable changes to this project will be documented in this file.
 - Moved the `bid.adamant.im` node to a new host (`159.69.31.136`); its URL is unchanged
 - Moved the `sunshine.adamant.im` node, which `sunshine.bbry.org` proxies, to a new host (`195.26.255.137`); the `sunshine.bbry.org` URL and its `alt_ip` are unchanged
 - Moved the `ipfs1test.adamant.im` IPFS test node to a new host (`195.26.255.137`); its URL is unchanged
+- Moved the `lake.adamant.im` node and its Tor endpoint to the ADAMANT node on `46.4.37.157`; the `lake.bbry.org` URL and its `alt_ip` are unchanged
+- The `ethnode2.bbry.org` proxy now forwards to `ethnode3.adamant.im`; its URL and `alt_ip` are unchanged
+- Marked the remaining Ethereum Tor node (`rekynxik…onion`) as having an index
 
 ### Removed
 
 - Removed retired `dashnode2.bbry.org` and `currencyinfo2.bbry.org` proxy endpoints
+- Removed the retired `ethnode2.adamant.im` Ethereum node and indexer and its Tor endpoint (`jpbrp6xa…onion`)
 
 ## [2.7.0] - 2026-08-01
 

@@ -35,7 +35,10 @@
     "displayName": "adm-node",
     "list": [
       { "url": "https://clown.adamant.im" },
-      { "url": "https://lake.adamant.im" },
+      {
+        "url": "https://lake.adamant.im",
+        "alt_ip": "http://46.4.37.157:36666"
+      },
       {
         "url": "https://endless.adamant.im",
         "alt_ip": "http://169.58.72.175:36666"
