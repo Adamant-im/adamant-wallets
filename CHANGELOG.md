@@ -18,6 +18,7 @@ All notable changes to this project will be documented in this file.
 - Updated the testnode1 IP fallback to `167.86.99.198`
 - Updated the testnode3 IP fallback to `167.86.113.240`
 - Moved the `bid.adamant.im` node to a new host (`159.69.31.136`); its URL is unchanged
+- Moved the `sunshine.adamant.im` node, which `sunshine.bbry.org` proxies, to a new host (`195.26.255.137`); the `sunshine.bbry.org` URL and its `alt_ip` are unchanged
 
 ### Removed
 
