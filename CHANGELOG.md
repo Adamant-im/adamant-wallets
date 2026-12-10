@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 - Added optional `minVersion` to the OpenAPI `Service` schema
 - Added IP fallback `167.86.99.198` for the `dschubba.adm.im` node
+- Added IP fallback `159.69.31.136` for the `bid.adamant.im` node
 
 ### Changed
 

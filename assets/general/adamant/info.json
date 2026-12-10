@@ -40,7 +40,10 @@
         "url": "https://endless.adamant.im",
         "alt_ip": "http://169.58.72.175:36666"
       },
-      { "url": "https://bid.adamant.im" },
+      {
+        "url": "https://bid.adamant.im",
+        "alt_ip": "http://159.69.31.136:36666"
+      },
       {
         "url": "https://debate.adamant.im",
         "alt_ip": "http://62.72.43.66:36666"
