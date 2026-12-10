@@ -16,6 +16,7 @@ All notable changes to this project will be documented in this file.
 - Updated the endless node IP fallback to `169.58.72.175`
 - Updated the testnode1 IP fallback to `167.86.99.198`
 - Updated the testnode3 IP fallback to `167.86.113.240`
+- Moved the `bid.adamant.im` node to a new host (`159.69.31.136`); its URL is unchanged
 
 ### Removed
 
