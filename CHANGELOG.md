@@ -29,6 +29,8 @@ All notable changes to this project will be documented in this file.
 - Removed the retired `dashnode2.adamant.im` Dash node and its Tor endpoint (`eq2blda4…onion`)
 - Moved the `info2.adm.im` rates service and its Tor endpoint to a new host (`195.26.255.137`); its URL is unchanged and its `alt_ip` is now `http://195.26.255.137:33088`
 - Removed the `lake.bbry.org` ADAMANT node proxy and the `currencyinfo1.bbry.org` rates proxy; their host (`147.93.132.93`) is being retired
+- Moved the `tauri.adm.im` node and its Tor endpoint to the ADAMANT node on `169.58.146.140`; its URL is unchanged and its `alt_ip` is now `http://169.58.146.140:36666`
+- Moved the `ipfs2test.adamant.im` IPFS test node to a new host (`62.72.43.66`); its URL is unchanged
 
 ### Removed
 
