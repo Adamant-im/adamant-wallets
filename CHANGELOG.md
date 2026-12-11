@@ -28,6 +28,7 @@ All notable changes to this project will be documented in this file.
 - Moved the `dashnode1.adamant.im` Dash node and its Tor endpoint to a new host (`195.201.242.108`); its URL is unchanged and its `alt_ip` is now `http://195.201.242.108:44101`; the `dashnode1.bbry.org` proxy forwards to the new host
 - Removed the retired `dashnode2.adamant.im` Dash node and its Tor endpoint (`eq2blda4…onion`)
 - Moved the `info2.adm.im` rates service and its Tor endpoint to a new host (`195.26.255.137`); its URL is unchanged and its `alt_ip` is now `http://195.26.255.137:33088`
+- Removed the `lake.bbry.org` ADAMANT node proxy and the `currencyinfo1.bbry.org` rates proxy; their host (`147.93.132.93`) is being retired
 
 ### Removed
 

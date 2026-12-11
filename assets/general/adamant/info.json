@@ -64,10 +64,6 @@
         "alt_ip": "http://167.86.99.198:36666"
       },
       {
-        "url": "https://lake.bbry.org",
-        "alt_ip": "http://147.93.132.93:31009"
-      },
-      {
         "url": "https://sunshine.bbry.org",
         "alt_ip": "http://147.93.131.80:28785"
       },
@@ -101,10 +97,6 @@
         {
           "url": "https://info2.adm.im",
           "alt_ip": "http://195.26.255.137:33088"
-        },
-        {
-          "url": "https://currencyinfo1.bbry.org",
-          "alt_ip": "http://147.93.132.93:1948"
         }
       ],
       "healthCheck": {
@@ -203,10 +195,6 @@
           {
             "url": "https://info2.adm.im",
             "alt_ip": "http://195.26.255.137:33088"
-          },
-          {
-            "url": "https://currencyinfo1.bbry.org",
-            "alt_ip": "http://147.93.132.93:1948"
           }
         ],
         "healthCheck": {
