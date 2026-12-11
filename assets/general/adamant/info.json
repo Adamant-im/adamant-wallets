@@ -52,7 +52,6 @@
         "alt_ip": "http://62.72.43.66:36666"
       },
       { "url": "http://184.94.215.92:45555" },
-      { "url": "https://node2.blockchain2fa.io" },
       {
         "url": "https://tegmine.adm.im"
       },
@@ -129,7 +128,7 @@
         },
         {
           "url": "https://ipfs6.adamant.business",
-          "alt_ip": "http://75.119.138.235:44099"
+          "alt_ip": "http://195.201.242.108:44100"
         },
         {
           "url": "https://ipfs4.bbry.org",

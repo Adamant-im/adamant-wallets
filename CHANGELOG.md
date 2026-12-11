@@ -24,11 +24,15 @@ All notable changes to this project will be documented in this file.
 - Moved the `lake.adamant.im` node and its Tor endpoint to the ADAMANT node on `46.4.37.157`; the `lake.bbry.org` URL and its `alt_ip` are unchanged
 - The `ethnode2.bbry.org` proxy now forwards to `ethnode3.adamant.im`; its URL and `alt_ip` are unchanged
 - Marked the remaining Ethereum Tor node (`rekynxik…onion`) as having an index
+- Moved the `ipfs6.adamant.business` IPFS node and its Tor endpoint to a new host (`195.201.242.108`); its URL is unchanged and its `alt_ip` is now `http://195.201.242.108:44100`
+- Moved the `dashnode1.adamant.im` Dash node and its Tor endpoint to a new host (`195.201.242.108`); its URL is unchanged and its `alt_ip` is now `http://195.201.242.108:44101`; the `dashnode1.bbry.org` proxy forwards to the new host
 
 ### Removed
 
 - Removed retired `dashnode2.bbry.org` and `currencyinfo2.bbry.org` proxy endpoints
 - Removed the retired `ethnode2.adamant.im` Ethereum node and indexer and its Tor endpoint (`jpbrp6xa…onion`)
+- Removed the retired `btcnode1.adamant.im` Bitcoin node and indexer and its Tor endpoint (`cc6ibzkf…onion`)
+- Removed the retired `node2.blockchain2fa.io` ADAMANT node
 
 ## [2.7.0] - 2026-08-01
 
