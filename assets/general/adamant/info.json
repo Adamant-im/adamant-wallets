@@ -53,7 +53,8 @@
       },
       { "url": "http://184.94.215.92:45555" },
       {
-        "url": "https://tegmine.adm.im"
+        "url": "https://tegmine.adm.im",
+        "alt_ip": "http://147.93.131.80:36666"
       },
       {
         "url": "https://tauri.adm.im",
