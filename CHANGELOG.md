@@ -8,6 +8,8 @@ All notable changes to this project will be documented in this file.
 
 - Added optional `minVersion` to the OpenAPI `Service` schema
 - Added IP fallback `167.86.99.198` for the `dschubba.adm.im` node
+- Added IP fallback `159.69.31.136` for the `bid.adamant.im` node
+- Added IP fallback `46.4.37.157` for the `lake.adamant.im` node
 
 ### Changed
 
@@ -16,10 +18,27 @@ All notable changes to this project will be documented in this file.
 - Updated the endless node IP fallback to `169.58.72.175`
 - Updated the testnode1 IP fallback to `167.86.99.198`
 - Updated the testnode3 IP fallback to `167.86.113.240`
+- Moved the `bid.adamant.im` node to a new host (`159.69.31.136`); its URL is unchanged
+- Moved the `sunshine.adamant.im` node, which `sunshine.bbry.org` proxies, to a new host (`195.26.255.137`); the `sunshine.bbry.org` URL and its `alt_ip` are unchanged
+- Moved the `ipfs1test.adamant.im` IPFS test node to a new host (`195.26.255.137`); its URL is unchanged
+- Moved the `lake.adamant.im` node and its Tor endpoint to the ADAMANT node on `46.4.37.157`; the `lake.bbry.org` URL and its `alt_ip` are unchanged
+- The `ethnode2.bbry.org` proxy now forwards to `ethnode3.adamant.im`; its URL and `alt_ip` are unchanged
+- Marked the remaining Ethereum Tor node (`rekynxik…onion`) as having an index
+- Moved the `ipfs6.adamant.business` IPFS node and its Tor endpoint to a new host (`195.201.242.108`); its URL is unchanged and its `alt_ip` is now `http://195.201.242.108:44100`
+- Moved the `dashnode1.adamant.im` Dash node and its Tor endpoint to a new host (`195.201.242.108`); its URL is unchanged and its `alt_ip` is now `http://195.201.242.108:44101`; the `dashnode1.bbry.org` proxy forwards to the new host
+- Removed the retired `dashnode2.adamant.im` Dash node and its Tor endpoint (`eq2blda4…onion`)
+- Moved the `info2.adm.im` rates service and its Tor endpoint to a new host (`195.26.255.137`); its URL is unchanged and its `alt_ip` is now `http://195.26.255.137:33088`
+- Removed the `lake.bbry.org` ADAMANT node proxy and the `currencyinfo1.bbry.org` rates proxy; their host (`147.93.132.93`) is being retired
+- Moved the `tauri.adm.im` node and its Tor endpoint to the ADAMANT node on `169.58.146.140`; its URL is unchanged and its `alt_ip` is now `http://169.58.146.140:36666`
+- Moved the `ipfs2test.adamant.im` IPFS test node to a new host (`62.72.43.66`); its URL is unchanged
+- Moved the `tegmine.adm.im` node to the ADAMANT node on `147.93.131.80`; its URL is unchanged and its new `alt_ip` is `http://147.93.131.80:36666`
 
 ### Removed
 
 - Removed retired `dashnode2.bbry.org` and `currencyinfo2.bbry.org` proxy endpoints
+- Removed the retired `ethnode2.adamant.im` Ethereum node and indexer and its Tor endpoint (`jpbrp6xa…onion`)
+- Removed the retired `btcnode1.adamant.im` Bitcoin node and indexer and its Tor endpoint (`cc6ibzkf…onion`)
+- Removed the retired `node2.blockchain2fa.io` ADAMANT node
 
 ## [2.7.0] - 2026-08-01
 

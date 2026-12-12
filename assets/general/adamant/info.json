@@ -35,32 +35,34 @@
     "displayName": "adm-node",
     "list": [
       { "url": "https://clown.adamant.im" },
-      { "url": "https://lake.adamant.im" },
+      {
+        "url": "https://lake.adamant.im",
+        "alt_ip": "http://46.4.37.157:36666"
+      },
       {
         "url": "https://endless.adamant.im",
         "alt_ip": "http://169.58.72.175:36666"
       },
-      { "url": "https://bid.adamant.im" },
+      {
+        "url": "https://bid.adamant.im",
+        "alt_ip": "http://159.69.31.136:36666"
+      },
       {
         "url": "https://debate.adamant.im",
         "alt_ip": "http://62.72.43.66:36666"
       },
       { "url": "http://184.94.215.92:45555" },
-      { "url": "https://node2.blockchain2fa.io" },
       {
-        "url": "https://tegmine.adm.im"
+        "url": "https://tegmine.adm.im",
+        "alt_ip": "http://147.93.131.80:36666"
       },
       {
         "url": "https://tauri.adm.im",
-        "alt_ip": "http://154.26.159.245:36666"
+        "alt_ip": "http://169.58.146.140:36666"
       },
       {
         "url": "https://dschubba.adm.im",
         "alt_ip": "http://167.86.99.198:36666"
-      },
-      {
-        "url": "https://lake.bbry.org",
-        "alt_ip": "http://147.93.132.93:31009"
       },
       {
         "url": "https://sunshine.bbry.org",
@@ -95,11 +97,7 @@
         },
         {
           "url": "https://info2.adm.im",
-          "alt_ip": "http://207.180.210.95:33088"
-        },
-        {
-          "url": "https://currencyinfo1.bbry.org",
-          "alt_ip": "http://147.93.132.93:1948"
+          "alt_ip": "http://195.26.255.137:33088"
         }
       ],
       "healthCheck": {
@@ -123,7 +121,7 @@
         },
         {
           "url": "https://ipfs6.adamant.business",
-          "alt_ip": "http://75.119.138.235:44099"
+          "alt_ip": "http://195.201.242.108:44100"
         },
         {
           "url": "https://ipfs4.bbry.org",
@@ -197,11 +195,7 @@
           },
           {
             "url": "https://info2.adm.im",
-            "alt_ip": "http://207.180.210.95:33088"
-          },
-          {
-            "url": "https://currencyinfo1.bbry.org",
-            "alt_ip": "http://147.93.132.93:1948"
+            "alt_ip": "http://195.26.255.137:33088"
           }
         ],
         "healthCheck": {
