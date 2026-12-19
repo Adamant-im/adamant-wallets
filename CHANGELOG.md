@@ -42,6 +42,7 @@ All notable changes to this project will be documented in this file.
 - Removed the retired `dashnode2.adamant.im` Dash node and its Tor endpoint (`eq2blda4…onion`)
 - Removed the retired `lake.bbry.org` ADAMANT node proxy and the `currencyinfo1.bbry.org` rates proxy
 - Removed the retired Tor3 ADM node (`37g5to…onion`)
+- Removed the ADAMANT testnet node `http://81.0.247.181:36667` because its public API returns `API access denied`
 
 ## [2.7.0] - 2026-08-01
 
