@@ -36,11 +36,7 @@
     "list": [
       {
         "url": "https://dashnode1.adamant.im",
-        "alt_ip": "http://45.85.147.224:44099"
-      },
-      {
-        "url": "https://dashnode2.adamant.im",
-        "alt_ip": "http://207.180.210.95:44099"
+        "alt_ip": "http://195.201.242.108:44101"
       },
       {
         "url": "https://dashnode1.bbry.org",
@@ -78,9 +74,6 @@
       "list": [
         {
           "url": "http://ldod53womnlwjmd4noq5yuq26xx3mmbrr4uogkfymuakhofjcuqeygad.onion"
-        },
-        {
-          "url": "http://eq2blda45h4kakbuq3g4stcgatiwqaefgmxzfsfuiahpdbt2pvbbepad.onion"
         }
       ],
       "healthCheck": {
